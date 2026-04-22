@@ -3,6 +3,7 @@
   "nav": {
     "home": "Home",
     "collection": "Collection",
+    "contact": "Contact",
     "language": "Türkçe"
   },
   "hero": {
@@ -36,6 +37,26 @@
   "footer": {
     "tagline": "The legacy of master hands.",
     "rights": "All rights reserved."
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Reach out for questions, custom orders, or collaboration opportunities.",
+    "reachUsTitle": "Get in Touch",
+    "reachUsDesc": "The DGN Knifes team is here to get back to you as soon as possible.",
+    "address": "Knife Makers Bazaar No:12, Bursa / Turkey",
+    "socialTitle": "Social Media",
+    "formTitle": "Send Us an Email",
+    "formDesc": "Fill the form and send your message directly via your default email app.",
+    "mailSubjectPrefix": "Contact Request -",
+    "form": {
+      "name": "Full Name",
+      "email": "Email",
+      "message": "Message",
+      "namePlaceholder": "Enter your name",
+      "emailPlaceholder": "example@mail.com",
+      "messagePlaceholder": "Write your message",
+      "send": "Send Message"
+    }
   },
   "product1_name": "Chef's Knife — Aleppo Series",
   "product1_desc": "Adorned with the exquisite patterns of Damascus steel, this chef's knife becomes a work of art in your kitchen. Its walnut handle carries the soul of the master in every cut.",

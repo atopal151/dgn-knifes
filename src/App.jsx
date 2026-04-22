@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'framer-motion';
 import Layout from './components/Layout';
 import Home from './pages/Home';
 import Collection from './pages/Collection';
+import Contact from './pages/Contact';
 
 function AnimatedPage({ children }) {
   return (
@@ -37,6 +38,14 @@ function App() {
             element={
               <AnimatedPage>
                 <Collection />
+              </AnimatedPage>
+            }
+          />
+          <Route
+            path="/contact"
+            element={
+              <AnimatedPage>
+                <Contact />
               </AnimatedPage>
             }
           />

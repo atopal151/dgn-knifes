@@ -3,6 +3,7 @@
   "nav": {
     "home": "Ana Sayfa",
     "collection": "Koleksiyon",
+    "contact": "İletişim",
     "language": "English"
   },
   "hero": {
@@ -36,6 +37,26 @@
   "footer": {
     "tagline": "Usta ellerin mirası.",
     "rights": "Tüm hakları saklıdır."
+  },
+  "contact": {
+    "title": "İletişim",
+    "subtitle": "Sorularınız, özel sipariş talepleriniz veya iş birlikleri için bize ulaşın.",
+    "reachUsTitle": "Bize Ulaşın",
+    "reachUsDesc": "DGN Knifes ekibi, size en kısa sürede dönüş yapmak için burada.",
+    "address": "Bıçakçılar Çarşısı No:12, Bursa / Türkiye",
+    "socialTitle": "Sosyal Medya",
+    "formTitle": "Mail Gönderin",
+    "formDesc": "Formu doldurun, varsayılan mail uygulamanız ile bize direkt mesaj gönderin.",
+    "mailSubjectPrefix": "İletişim Talebi -",
+    "form": {
+      "name": "Ad Soyad",
+      "email": "E-posta",
+      "message": "Mesaj",
+      "namePlaceholder": "Adınızı girin",
+      "emailPlaceholder": "ornek@mail.com",
+      "messagePlaceholder": "Mesajınızı yazın",
+      "send": "Mesaj Gönder"
+    }
   },
   "product1_name": "Şef Bıçağı — Halep Serisi",
   "product1_desc": "Şam çeliğinin eşsiz desenleriyle bezeli bu şef bıçağı, mutfağınızda bir sanat eserine dönüşür. Ceviz ağacı sapı, her kesişte ustanın ruhunu elinize taşır.",

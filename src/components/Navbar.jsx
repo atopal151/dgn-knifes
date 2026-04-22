@@ -7,6 +7,7 @@ import { Menu, X } from 'lucide-react';
 const NAV_LINKS = [
   { key: 'nav.home', to: '/' },
   { key: 'nav.collection', to: '/collection' },
+  { key: 'nav.contact', to: '/contact' },
 ];
 
 export default function Navbar() {
