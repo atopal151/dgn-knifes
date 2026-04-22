@@ -17,7 +17,7 @@ export default {
         muted: '#5D4E3E',
       },
       fontFamily: {
-        heading: ['"Playfair Display"', 'serif'],
+        heading: ['"Inter"', 'sans-serif'],
         body: ['"Inter"', 'sans-serif'],
       },
     },
