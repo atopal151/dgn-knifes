@@ -1,0 +1,56 @@
+{
+  "brand": "DGN KNIFES",
+  "nav": {
+    "home": "Home",
+    "collection": "Collection",
+    "language": "Türkçe"
+  },
+  "hero": {
+    "badge": "Master Hands, Unmatched Sharpness",
+    "title": "A Sharp Legacy From Tradition to the Future",
+    "subtitle": "Each of our knives is a reflection of centuries-old craftsmanship and Anatolia's ancient steel-forging tradition.",
+    "cta": "Explore the Collection"
+  },
+  "collection": {
+    "title": "Our Collection",
+    "subtitle": "Each one unique, each one a masterwork. Discover our handcrafted knives.",
+    "viewDetail": "View Collection",
+    "filterAll": "All",
+    "filterMutfak": "Kitchen",
+    "filterAv": "Hunting",
+    "filterKoleksiyon": "Collection",
+    "material": "Material",
+    "handle": "Handle",
+    "emptyState": "No products found in this category."
+  },
+  "craftsmanship": {
+    "title": "50+ Years of Mastery",
+    "description": "We bring you the traditional Turkish knife-making art passed down through generations, blended with modern techniques.",
+    "stat1_value": "500+",
+    "stat1_label": "Products",
+    "stat2_value": "Handcraft",
+    "stat2_label": "In Every Detail",
+    "stat3_value": "30+",
+    "stat3_label": "Countries Served"
+  },
+  "footer": {
+    "tagline": "The legacy of master hands.",
+    "rights": "All rights reserved."
+  },
+  "product1_name": "Chef's Knife — Aleppo Series",
+  "product1_desc": "Adorned with the exquisite patterns of Damascus steel, this chef's knife becomes a work of art in your kitchen. Its walnut handle carries the soul of the master in every cut.",
+  "product2_name": "Bread Knife — Sivas Series",
+  "product2_desc": "With its serrated edge that gently slices through the crustiest loaves, this knife is an indispensable companion at your table. Born from traditional forging techniques.",
+  "product3_name": "Vegetable Knife — Urfa Series",
+  "product3_desc": "Its compact form, crafted with fine detail, offers full control even in the most delicate cuts. The elegant touch of Anatolian cuisine.",
+  "product4_name": "Hunter's Knife — Kars Series",
+  "product4_desc": "Defying the harsh mountain climate, this knife is a trustworthy companion in the wild. Its deer antler handle is a symbol of unity with nature.",
+  "product5_name": "Skinning Knife — Artvin Series",
+  "product5_desc": "Standing by your side in moments demanding the finest precision after the hunt, this blade never loses its edge. Its olive wood handle leaves a warm feeling in the hand.",
+  "product6_name": "Camp Knife — Bolu Series",
+  "product6_desc": "A knife that has proven its durability in forests, mountains, and every condition. With its oak handle and thick steel body, it is the master of the wilderness.",
+  "product7_name": "Ottoman Dagger — Sultan Series",
+  "product7_desc": "With its gold-engraved hilt and legendary Damascus steel, this collection piece keeps the grandeur of the Ottoman Empire alive. Where art meets power.",
+  "product8_name": "Yatagan — Seljuk Series",
+  "product8_desc": "Carrying the spirit of Seljuk warriors, this legendary sword-knife with hand-carved brass details is a collector's treasure."
+}

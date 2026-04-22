@@ -1,0 +1,56 @@
+{
+  "brand": "DGN KNIFES",
+  "nav": {
+    "home": "Ana Sayfa",
+    "collection": "Koleksiyon",
+    "language": "English"
+  },
+  "hero": {
+    "badge": "Usta Ellerden, Eşsiz Keskinlik",
+    "title": "Gelenekten Geleceğe Uzanan Keskin Bir Miras",
+    "subtitle": "Her bıçağımız, nesiller boyu aktarılan ustalığın ve Anadolu'nun kadim çelik geleneğinin bir yansımasıdır.",
+    "cta": "Koleksiyonu Keşfet"
+  },
+  "collection": {
+    "title": "Koleksiyonumuz",
+    "subtitle": "Her biri benzersiz, her biri bir usta eseri. El yapımı bıçaklarımızla tanışın.",
+    "viewDetail": "Koleksiyonu Gör",
+    "filterAll": "Tümü",
+    "filterMutfak": "Mutfak",
+    "filterAv": "Av",
+    "filterKoleksiyon": "Koleksiyon",
+    "material": "Malzeme",
+    "handle": "Sap",
+    "emptyState": "Bu kategoride ürün bulunamadı."
+  },
+  "craftsmanship": {
+    "title": "50+ Yıllık Ustalık",
+    "description": "Nesilden nesile aktarılan geleneksel Türk bıçak yapım sanatını, modern tekniklerle harmanlayarak sizlere ulaştırıyoruz.",
+    "stat1_value": "500+",
+    "stat1_label": "Ürün",
+    "stat2_value": "El İşçiliği",
+    "stat2_label": "Her Detayda",
+    "stat3_value": "30+",
+    "stat3_label": "Ülkeye Teslimat"
+  },
+  "footer": {
+    "tagline": "Usta ellerin mirası.",
+    "rights": "Tüm hakları saklıdır."
+  },
+  "product1_name": "Şef Bıçağı — Halep Serisi",
+  "product1_desc": "Şam çeliğinin eşsiz desenleriyle bezeli bu şef bıçağı, mutfağınızda bir sanat eserine dönüşür. Ceviz ağacı sapı, her kesişte ustanın ruhunu elinize taşır.",
+  "product2_name": "Ekmek Bıçağı — Sivas Serisi",
+  "product2_desc": "Dalgalı ağzıyla ekmeğin kabuğunu nazikçe kesen bu bıçak, sofranızın vazgeçilmez yoldaşıdır. Geleneksel dövme tekniğiyle hayat bulmuştur.",
+  "product3_name": "Sebze Bıçağı — Urfa Serisi",
+  "product3_desc": "İnce detaylarla işlenmiş kompakt formu, en hassas kesimlerinizde bile tam kontrol sunar. Anadolu mutfağının zarif dokunuşu.",
+  "product4_name": "Avcı Bıçağı — Kars Serisi",
+  "product4_desc": "Dağların sert iklimine meydan okuyan bu bıçak, doğada güvenilir bir yol arkadaşıdır. Geyik boynuzu sapı, doğayla bütünleşmenin simgesi.",
+  "product5_name": "Yüzme Bıçağı — Artvin Serisi",
+  "product5_desc": "Av sonrası en ince işçilik gerektiren anlarda yanınızda olan bu bıçak, keskinliğini asla yitirmez. Zeytin ağacı sapı, elde sıcak bir his bırakır.",
+  "product6_name": "Kamp Bıçağı — Bolu Serisi",
+  "product6_desc": "Ormanda, dağda, her koşulda dayanıklılığını kanıtlamış bir bıçak. Meşe ağacı sapı ve kalın çelik gövdesi ile doğanın efendisi.",
+  "product7_name": "Osmanlı Hançeri — Padişah Serisi",
+  "product7_desc": "Altın işlemeli kabzası ve efsanevi Şam çeliğiyle, Osmanlı'nın ihtişamını yaşatan bir koleksiyon parçası. Sanat ve gücün buluşma noktası.",
+  "product8_name": "Yatağan — Selçuklu Serisi",
+  "product8_desc": "Selçuklu savaşçılarının ruhunu taşıyan bu efsanevi kılıç-bıçak, el oyması pirinç detaylarıyla koleksiyonerlerin gözdesidir."
+}
